@@ -47,6 +47,26 @@ The written report states that observations with unknown categories were retaine
 
 Both documents identify outreach method, timing, prior campaign outcome and economic factors as relevant predictors in the fitted model. The reported positive class prevalence is low, so accuracy by itself is not a reliable indicator of campaign usefulness. For example, always predicting the majority class in the written report would achieve approximately 88.7% accuracy. AUC summarizes discrimination and does not demonstrate deployment performance.
 
+## Authentic SAS output evidence
+
+These original images were extracted from the submitted academic presentation. They are the presentation's reported **30,478-record** analysis outputs, not an independent re-run or a claimed production model. The source documents and institutional identifiers are not publicly included.
+
+**SAS MEANS procedure — numerical summary**
+
+![SAS MEANS procedure output for 30,478 observations](docs/images/sas-summary-statistics.png)
+
+**Subscription outcome frequency:** 3,858 positive outcomes (12.66%) and 26,620 negative outcomes (87.34%).
+
+![SAS frequency table documenting imbalanced subscription outcomes](docs/images/sas-subscription-frequency.png)
+
+**Exploratory analysis — age by outcome**
+
+![Original age distribution boxplot by subscription status](docs/images/sas-age-distribution.png)
+
+**Logistic regression — Type 3 analysis of effects** (as presented in the source slides)
+
+![SAS Type 3 Analysis of Effects output](docs/images/sas-type3-effects.png)
+
 ## Limitations and next experiments
 
 - Distinguish model fit or in-sample evaluation from a chronological holdout; original split details are unverified.
